@@ -1,0 +1,97 @@
+/* Blog Card Main Container */
+.custom-blog-card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 16px; /* rounded-2xl */
+    margin-top: 24px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* shadow-lg */
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+@media (min-width: 768px) {
+    .custom-blog-card {
+        flex-direction: row;
+        gap: 40px; /* md:gap-10 */
+    }
+}
+
+/* Dark Mode Support */
+.dark .custom-blog-card {
+    background-color: #374151; /* dark:bg-gray-700 */
+    border-color: #4b5563; /* dark:border-gray-600 */
+}
+
+/* Image Styling */
+.card-image-wrapper {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.card-thumb-img {
+    width: 100%;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.card-thumb-img:hover {
+    transform: scale(1.05); /* hover:scale-105 */
+}
+
+@media (min-width: 768px) {
+    .card-thumb-img {
+        width: 300px; /* md:w-[300px] */
+    }
+}
+
+/* Text Content Styling */
+.card-content-wrapper {
+    flex: 1;
+}
+
+.card-title {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 600;
+    margin-top: 12px;
+    color: #111;
+}
+
+.dark .card-title {
+    color: #fff;
+}
+
+@media (min-width: 768px) {
+    .card-title {
+        margin-top: 4px; /* md:mt-1 */
+    }
+}
+
+.card-subtitle {
+    color: #6b7280; /* text-gray-500 */
+    margin-top: 4px;
+    font-weight: 400;
+}
+
+/* Read More Button Styling */
+.read-more-btn {
+    margin-top: 16px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.875rem; /* text-sm */
+    background-color: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.read-more-btn:hover {
+    opacity: 0.85;
+}
+
+.dark .read-more-btn {
+    background-color: #f3f4f6;
+    color: #000;
+}

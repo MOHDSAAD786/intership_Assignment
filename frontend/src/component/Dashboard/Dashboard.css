@@ -1,0 +1,10 @@
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-main-content {
+    flex: 1; 
+    background-color: transparent;
+    min-width: 0;
+}

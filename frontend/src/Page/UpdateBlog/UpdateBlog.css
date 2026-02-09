@@ -1,0 +1,130 @@
+.update-container {
+    padding-bottom: 40px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 80px;
+}
+
+@media (min-width: 768px) {
+    .update-container {
+        margin-left: 320px;
+    }
+}
+
+.update-card {
+    max-width: 1152px; /* max-w-6xl */
+    margin: 32px auto;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+:global(.dark) .update-card {
+    background-color: #1f2937;
+    border-color: #374151;
+    color: white;
+}
+
+/* Header Section */
+.update-title {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.update-subtitle-text {
+    color: #6b7280;
+    margin-bottom: 16px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+/* Form Styling */
+.update-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.form-input, .form-select, .form-file {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+    width: 100%;
+}
+
+:global(.dark) .form-input, 
+:global(.dark) .form-select {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: white;
+}
+
+.form-file {
+    width: fit-content;
+}
+
+.thumbnail-preview {
+    width: 256px;
+    margin-top: 8px;
+    border-radius: 4px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: #111827;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1f2937;
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: #d1d5db;
+}
+
+.footer-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Editor spacing fix */
+.editor-wrapper {
+    color: black; /* Jodit content is usually black */
+}

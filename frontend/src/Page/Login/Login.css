@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    padding: 0;
+
+}
+.main-container-login{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-div{
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: ease all 0.3s;
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+}
+.form-div:hover{
+    transform: translateY(-20px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+.content-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+   
+}
+.content-div h2{
+    font-size: 30px;
+    margin: 0;
+}
+.content-div span{
+   color: #0d6efd;
+}
+.content-div p{
+    font-size: 18px;
+    color: #555;
+}
+.form-div form{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+    border: none;
+   
+}
+.form-div form .input-div{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+} .form-div form .input-div label{
+    color: #555;
+    font-size: 18px;
+}
+#login .form-div form .input-div input{
+     border: none;
+   border-bottom: 2px solid #918f8fb9;
+   width: 100%;
+   outline: none;
+   padding-top: 8px;
+   background: transparent;
+   font-size: 15px;
+}
+.main-container-login button{
+    width: 100%;
+    height: 40px;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color: #0d6efd;
+}
+.signup-p{
+    font-size: 18px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+}
+.signup-p span{
+    color: #0d6efd;
+    cursor: pointer;
+}
+
+/* input + icon container */
+#login .password-input{
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* input */
+.password-input input{
+  width: 100%;
+  padding-right: 35px;   /* eye ke liye space */
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+}
+
+/* eye icon */
+ .eye-icon{
+  position: absolute;
+  right: 5px;
+  cursor: pointer;
+  color: #555;
+  font-size: 20px;
+}
+.back-arrow{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 26px;
+  cursor: pointer;
+  color: #0d6efd;
+}
+@media (max-width:780) {
+    .form-div{
+        margin: 10px;
+    }
+}

@@ -1,0 +1,170 @@
+/* Container Layout */
+.yourblog-container {
+    padding-bottom: 40px;
+    padding-top: 80px;
+    min-height: 100vh;
+    background-color: transparent;
+}
+
+@media (min-width: 900px) {
+    .yourblog-container {
+        margin-left: 320px;
+    }
+}
+
+.yourblog-wrapper {
+    max-width: 1152px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+/* Card Style */
+.custom-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Table Style */
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.table-caption {
+    margin-top: 16px;
+    margin-bottom: 16px;
+    color: #6b7280;
+    font-size: 0.875rem;
+    text-align: left;
+}
+
+.custom-table th {
+    text-align: left;
+    padding: 12px;
+    color: #6b7280;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.custom-table td {
+    padding: 12px;
+    border-bottom: 1px solid #f3f4f6;
+    vertical-align: middle; /* Vertical Center for all cells */
+}
+
+/* Row Content & Vertical Alignment */
+.title-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.thumbnail {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.blog-title-link {
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 0;
+    color: #111827;
+}
+
+.blog-title-link:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+/* Action Dropdown */
+.relative {
+    position: relative;
+}
+
+.dots-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    color: #6b7280;
+}
+
+.dots-btn:hover {
+    background-color: #f3f4f6;
+}
+
+.custom-dropdown {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+    width: 140px;
+    padding: 4px;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    color: #374151;
+    border-radius: 4px;
+}
+
+.dropdown-item:hover {
+    background-color: #f9fafb;
+}
+
+.delete-text {
+    color: #ef4444;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Mobile Responsiveness (Screen < 480px) */
+@media (max-width: 480px) {
+    .hide-on-mobile {
+        display: none; 
+    }
+
+    .thumbnail {
+        width: 40px;
+        height: 40px;
+    }
+
+    .blog-title-link {
+        font-size: 0.85rem;
+        max-width: 180px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .custom-card {
+        padding: 10px;
+    }
+}

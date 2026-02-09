@@ -1,0 +1,73 @@
+
+.sidebar-container {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin-top: 40px; /* mt-10 = 2.5rem/40px */
+    width: 300px;
+    height: 100vh;
+    background-color: white;
+    border-right: 2px solid #d1d5db; /* border-gray-300 */
+    padding: 40px; /* p-10 */
+    z-index: 10;
+    
+}
+
+
+
+/* Tablet/Desktop view logic */
+@media (min-width: 900px) {
+    .sidebar-container {
+        display: block;
+    }
+}
+
+/* Content wrapper */
+.sidebar-content {
+    text-align: center;
+    padding-top: 40px; /* pt-10 */
+    padding-left: 12px;
+    padding-right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* space-y-2 */
+}
+
+/* Nav Item Styles */
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* gap-2 */
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 700; /* font-bold */
+    padding: 12px; /* p-3 */
+    border-radius: 16px; /* rounded-2xl */
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* Active Link State */
+.active-link {
+    background-color: #1f2937 !important; /* bg-gray-800 */
+    color: #e5e7eb !important; /* text-gray-200 */
+}
+
+/* Dark mode active link */
+:global(.dark) .active-link {
+    background-color: #111827 !important; /* dark:bg-gray-900 */
+}
+
+/* Nav Link Hover effect */
+.nav-item:hover {
+    background-color: #f3f4f6;
+}
+
+:global(.dark) .nav-item:hover {
+    background-color: #374151;
+}

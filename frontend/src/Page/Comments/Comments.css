@@ -1,0 +1,139 @@
+/* Container Layout */
+.comments-container {
+    padding-bottom: 40px;
+    padding-top: 80px;
+    min-height: 100vh;
+    background-color: transparent;
+}
+
+@media (min-width: 900px) {
+    .comments-container {
+        margin-left: 320px;
+    }
+}
+
+.comments-wrapper {
+    max-width: 1152px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+/* Card Style */
+.comments-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.custom-table th {
+    text-align: left;
+    padding: 12px;
+    color: #6b7280;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: #f9fafb;
+}
+
+.custom-table td {
+    padding: 12px;
+    border-bottom: 1px solid #f3f4f6;
+    vertical-align: middle;
+    color: #374151;
+}
+
+/* Header & Cell Alignment */
+.text-center-header {
+    text-align: center !important;
+}
+
+.action-cell {
+    text-align: center;
+}
+
+.action-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Text Handling */
+.title-truncate {
+    font-weight: 500;
+    color: #111827;
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.comment-content {
+    max-width: 300px;
+    word-wrap: break-word;
+    color: #4b5563;
+}
+
+.author-badge {
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.action-icon {
+    cursor: pointer;
+    color: #6b7280;
+    transition: all 0.2s;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+.action-icon:hover {
+    color: #2563eb;
+    background-color: #ebf2ff;
+    transform: scale(1.1);
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px !important;
+    color: #9ca3af;
+}
+
+/* Mobile Responsiveness (< 480px) */
+@media (max-width: 480px) {
+    .hide-on-mobile {
+        display: none; /* Author column hidden */
+    }
+
+    .title-truncate {
+        max-width: 120px;
+    }
+
+    .comment-content {
+        max-width: 150px;
+        font-size: 0.8rem;
+    }
+
+    .comments-wrapper {
+        padding: 0 10px;
+    }
+
+    .comments-card {
+        padding: 10px;
+    }
+}

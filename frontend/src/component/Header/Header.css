@@ -1,0 +1,120 @@
+.header-main-container{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+}
+.h-top-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5rem 8px 5rem 8px ;
+    position: relative;
+    flex-direction: column;
+    text-align: center;
+   
+   
+}
+.h-top-container h1{
+  font-size: 50px;
+    
+}
+.h-top-container h1 span{
+   background: linear-gradient(to right,rgb(66, 126, 205));
+    background-clip: text;
+    color:transparent
+}
+p{
+    margin: 6px 0px 6px 0px;
+    font-size: 18px;
+    max-width: 800px;
+    color: #555;
+}
+.h-top-container{
+    height: 100%;
+    width: 100%;
+}
+.h-top-right-container img{
+  max-width: 100vw;
+  max-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin-top: 10px;
+  
+}
+input{
+    height: 30px ;
+    border: none;
+    outline: none;
+   
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 80px;
+    margin-top: 25px;
+    border: 1px solid rgb(117, 113, 113);
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 10px;
+
+}
+form button{
+    border: none;
+    padding: 8px 14px 8px 14px;
+    background-color:#0d6efd;
+    border: 1px solid #0d6efd;
+    color: white;
+    cursor: pointer;
+
+}
+.get-started{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0d6efd;
+  height: 65px;
+  width: 180px;
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none; 
+}
+.get-started:hover{
+    background-color: #0d6dfdac;
+}
+.learn-more{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: gray;
+  height: 65px;
+  width: 180px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none; 
+}
+.learn-more:hover{
+    background-color: rgba(128, 128, 128, 0.71);
+}
+.button-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+@media (max-width:750px) {
+    form{
+        display: none;
+    }
+    .button-div{
+        flex-direction: column;
+    }
+}
